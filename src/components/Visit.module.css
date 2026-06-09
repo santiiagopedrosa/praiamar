@@ -1,0 +1,35 @@
+.sec {
+  background: var(--bay);
+  color: var(--sand);
+}
+
+.eyebrow { color: rgba(243, 236, 216, 0.7); }
+.title { color: var(--sand); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 46px;
+}
+
+.card h4 {
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: rgba(243, 236, 216, 0.7);
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-weight: 300;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.card a { color: var(--sand); }
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+}

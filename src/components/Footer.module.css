@@ -1,0 +1,37 @@
+.footer {
+  background: var(--slate);
+  color: rgba(243, 236, 216, 0.75);
+  text-align: center;
+  padding: 54px 24px;
+}
+
+.shell {
+  display: grid;
+  justify-items: center;
+}
+
+.soc {
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  margin: 22px 0;
+}
+
+.soc a {
+  color: var(--sand);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  border-bottom: 1px solid transparent;
+}
+
+.soc a:hover {
+  border-bottom-color: var(--sand);
+}
+
+.footer small {
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+}
