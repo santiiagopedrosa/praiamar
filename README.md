@@ -41,3 +41,4 @@ public/
 
 - Confirmar os preços em `src/data/menu.js` com o dono
 - Confirmar a morada e o horário em `src/components/Visit.jsx`
+# praiamar
